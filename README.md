@@ -4,9 +4,9 @@ A repository that holds me accountable when I fail to push code daily.
 
 ---
 
-## 😔 Total Shameful Days: **404**
-## 🗓️ Last Shame: **2026-11-26**
-## 🔥 Current Discipline Streak: **1 days**
+## 😔 Total Shameful Days: **405**
+## 🗓️ Last Shame: **2026-11-28**
+## 🔥 Current Discipline Streak: **0 days**
 
 ---
 
